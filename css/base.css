@@ -54,11 +54,11 @@ header {
 }
 
 header h3 {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: 200;
   display: flex;
   align-items: center;
-  gap: 2px;
+  gap: 1px;
 }
 
 header span {
@@ -81,25 +81,6 @@ header span {
   gap: 12px;
   margin-top: 60px;
   padding: 16px;
-}
-
-.hero .link {
-  width: 40%;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  border-radius: 8px;
-}
-
-.hero .link a {
-  border: 1px solid var(--accent);
-  border-radius: 50%;
-  padding: 0.2rem;
-}
-
-.hero a img {
-  width: 12px;
-  height: 12px;
 }
 
 nav {
@@ -125,11 +106,11 @@ nav {
 }
 
 .hero h1 {
-  font-size: 18px;
+  font-size: 24px;
 }
 
 .hero p {
-  font-size: 12px;
+  font-size: 13px;
   font-weight: var(--font-weight-2);
   color: var(--parag-text);
 }
@@ -141,7 +122,7 @@ nav {
 .btn-1,
 .btn-2 {
   padding: 4px 8px;
-  font-size: 12px;
+  font-size: 14px;
   border-radius: 20px;
   border: 1px solid var(--accent);
   background-color: var(--bg);
@@ -150,6 +131,7 @@ nav {
 
 .btn-2 {
   background-color: var(--accent);
+  font-weight: var(--font-weight);
   border: none;
 }
 
@@ -161,7 +143,12 @@ nav {
   width: 100%;
   border-radius: 4px;
   overflow: hidden;
+  height: 250px;
   box-shadow: 1px -1px 6px var(--border-line);
+}
+
+.profile-image img {
+  object-fit: contain;
 }
 
 .service {
@@ -179,14 +166,14 @@ nav {
 }
 
 .service h2 {
-  font-size: 16px;
+  font-size: 20px;
   font-weight: var(--font-weight);
   text-align: center;
 }
 
 .service > p {
   text-align: center;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: var(--font-weight-2);
   color: var(--parag-text);
   margin: auto 20px 12px;
@@ -215,7 +202,7 @@ nav {
 }
 
 .list-right h3 {
-  font-size: 14px;
+  font-size: 16px;
   font-weight: var(--font-weight-2);
 }
 
@@ -240,14 +227,14 @@ nav {
 }
 
 .about h2 {
-  font-size: 16px;
+  font-size: 20px;
   font-weight: var(--font-weight);
   text-align: center;
 }
 
 .about > p {
   text-align: center;
-  font-size: 11px;
+  font-size: 13px;
   margin: auto 20px 12px;
   font-weight: var(--font-weight-2);
   color: var(--parag-text);
@@ -261,9 +248,14 @@ nav {
 
 .about-image {
   width: 100%;
+  height: 250px;
   border-radius: 4px;
   overflow: hidden;
   box-shadow: 1px -1px 6px var(--border-line);
+}
+
+.about-image img {
+  object-fit: contain;
 }
 
 .about-container h3 {
@@ -273,7 +265,7 @@ nav {
 }
 
 .about-container p {
-  font-size: 12px;
+  font-size: 13px;
   font-weight: var(--font-weight-2);
   color: var(--parag-text);
 }
@@ -291,14 +283,14 @@ nav {
 }
 
 .detaily h4 {
-  font-size: 12px;
+  font-size: 16px;
   color: var(--accent);
   font-weight: var(--font-weight-2);
 }
 
 .detaily p {
   display: flex;
-  font-size: 11px;
+  font-size: 13px;
   align-items: center;
   gap: 6px;
 }
@@ -327,14 +319,14 @@ nav {
 }
 
 .skills h2 {
-  font-size: 16px;
+  font-size: 20px;
   font-weight: var(--font-weight);
   text-align: center;
 }
 
 .skills > p {
   text-align: center;
-  font-size: 11px;
+  font-size: 13px;
   margin: auto 20px 12px;
   font-weight: var(--font-weight-2);
   color: var(--parag-text);
@@ -363,7 +355,7 @@ nav {
 }
 
 .skill p {
-  font-size: 11px;
+  font-size: 13px;
   font-weight: var(--font-weight1);
 }
 
@@ -373,8 +365,8 @@ nav {
   overflow: hidden;
   padding: 14px 0;
   opacity: 0.78;
-  /* -webkit-mask-image: linear-gradient(to-right, transparent, #000 12%, #000 88%, transparent);
-    mask-image: linear-gradient(to-right, transparent, #000 12%, #000 88%, transparent); */
+  background: linear-gradient(to right, #3238799a, #31345733);
+  margin-top: 14px;
 }
 
 .tool-logo {
@@ -410,14 +402,14 @@ nav {
 }
 
 .projects h2 {
-  font-size: 16px;
+  font-size: 20px;
   font-weight: var(--font-weight);
   text-align: center;
 }
 
 .projects > p {
   text-align: center;
-  font-size: 11px;
+  font-size: 13px;
   /* margin: auto 20px 12px; */
   font-weight: var(--font-weight-2);
   color: var(--parag-text);
@@ -511,14 +503,14 @@ a img {
 }
 
 .contact h2 {
-  font-size: 16px;
+  font-size: 20px;
   font-weight: var(--font-weight);
   text-align: center;
 }
 
 .contact > p {
   text-align: center;
-  font-size: 11px;
+  font-size: 13px;
   /* margin: auto 20px 12px; */
   font-weight: var(--font-weight-2);
   color: var(--parag-text);
@@ -544,11 +536,6 @@ textarea {
   color: var(--text);
 }
 
-input:active,
-textarea:hover {
-  background-color: var(--accent);
-}
-
 input::placeholder,
 textarea::placeholder {
   color: var(--parag-text);
@@ -566,15 +553,47 @@ form button {
   color: var(--text);
 }
 
+.marquee {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  padding-block: 14px;
+}
+
+.marquee .link {
+  width: 40%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-radius: 8px;
+  gap: 8px;
+  padding: 0 14px;
+}
+
+.marquee .link a {
+  border: 1px solid var(--accent);
+  border-radius: 30%;
+  padding: 0.3rem;
+}
+
+.marquee a img {
+  width: 20px;
+  height: 20px;
+}
+
 marquee {
   padding: 4px 16px;
   background-color: var(--accent);
 }
 
 footer {
+  display: flex;
+  gap: 2px;
+  justify-content: center;
+  align-items: center;
   padding: 8px;
   text-align: center;
-  font-size: 9px;
+  font-size: 12px;
 }
 
 @keyframes marquee {
