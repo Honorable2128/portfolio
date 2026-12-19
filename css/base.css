@@ -54,7 +54,7 @@ header {
 }
 
 header h3 {
-  font-size: 16px;
+  font-size: 20px;
   font-weight: 200;
   display: flex;
   align-items: center;
@@ -63,10 +63,10 @@ header h3 {
 
 header span {
   background-color: var(--accent);
-  padding: 1px 3px;
+  padding: 2px 4px;
   border-radius: 2px;
   font-size: 500;
-  font-size: 16px;
+  font-size: 20px;
 }
 
 .menu-btn {
@@ -93,7 +93,7 @@ nav {
   gap: 4px;
 }
 .hero-body h4 {
-  font-size: 20px;
+  font-size: 28px;
   font-weight: var(--font-weight1);
   display: flex;
   align-items: center;
@@ -106,11 +106,11 @@ nav {
 }
 
 .hero h1 {
-  font-size: 24px;
+  font-size: 30px;
 }
 
 .hero p {
-  font-size: 13px;
+  font-size: 16px;
   font-weight: var(--font-weight-2);
   color: var(--parag-text);
 }
@@ -121,8 +121,8 @@ nav {
 
 .btn-1,
 .btn-2 {
-  padding: 4px 8px;
-  font-size: 14px;
+  padding: 4px 12px;
+  font-size: 16px;
   border-radius: 20px;
   border: 1px solid var(--accent);
   background-color: var(--bg);
@@ -159,21 +159,21 @@ nav {
 }
 
 .service h5 {
-  font-size: 10px;
+  font-size: 14px;
   color: var(--accent);
   font-weight: var(--font-weight-2);
   text-align: center;
 }
 
 .service h2 {
-  font-size: 20px;
+  font-size: 24px;
   font-weight: var(--font-weight);
   text-align: center;
 }
 
 .service > p {
   text-align: center;
-  font-size: 13px;
+  font-size: 16px;
   font-weight: var(--font-weight-2);
   color: var(--parag-text);
   margin: auto 20px 12px;
@@ -196,6 +196,7 @@ nav {
 .list-left {
   width: 40px;
   height: 40px;
+  flex-shrink: 0;
 }
 
 .list-right {
@@ -205,12 +206,12 @@ nav {
 }
 
 .list-right h3 {
-  font-size: 16px;
+  font-size: 20px;
   font-weight: var(--font-weight-2);
 }
 
 .list-right p {
-  font-size: 13px;
+  font-size: 16px;
   font-weight: var(--font-weight-2);
   color: var(--parag-text);
 }
@@ -223,21 +224,21 @@ nav {
 }
 
 .about h5 {
-  font-size: 10px;
+  font-size: 14px;
   color: var(--accent);
   font-weight: var(--font-weight-2);
   text-align: center;
 }
 
 .about h2 {
-  font-size: 20px;
+  font-size: 24px;
   font-weight: var(--font-weight);
   text-align: center;
 }
 
 .about > p {
   text-align: center;
-  font-size: 13px;
+  font-size: 16px;
   margin: auto 20px 12px;
   font-weight: var(--font-weight-2);
   color: var(--parag-text);
@@ -262,7 +263,7 @@ nav {
 }
 
 .about-container h3 {
-  font-size: 20px;
+  font-size: 24px;
   font-weight: var(--font-weight);
   margin-top: 8px;
 }
@@ -286,14 +287,14 @@ nav {
 }
 
 .detaily h4 {
-  font-size: 16px;
+  font-size: 20px;
   color: var(--accent);
   font-weight: var(--font-weight-2);
 }
 
 .detaily p {
   display: flex;
-  font-size: 14px;
+  font-size: 16px;
   align-items: center;
   gap: 6px;
 }
@@ -315,21 +316,21 @@ nav {
 }
 
 .skills h5 {
-  font-size: 10px;
+  font-size: 14px;
   color: var(--accent);
   font-weight: var(--font-weight-2);
   text-align: center;
 }
 
 .skills h2 {
-  font-size: 20px;
+  font-size: 24px;
   font-weight: var(--font-weight);
   text-align: center;
 }
 
 .skills > p {
   text-align: center;
-  font-size: 13px;
+  font-size: 16px;
   margin: auto 20px 12px;
   font-weight: var(--font-weight-2);
   color: var(--parag-text);
@@ -358,7 +359,7 @@ nav {
 }
 
 .skill p {
-  font-size: 13px;
+  font-size: 16px;
   font-weight: var(--font-weight1);
 }
 
@@ -398,21 +399,21 @@ nav {
 }
 
 .projects h5 {
-  font-size: 10px;
+  font-size: 14px;
   color: var(--accent);
   font-weight: var(--font-weight-2);
   text-align: center;
 }
 
 .projects h2 {
-  font-size: 20px;
+  font-size: 24px;
   font-weight: var(--font-weight);
   text-align: center;
 }
 
 .projects > p {
   text-align: center;
-  font-size: 13px;
+  font-size: 16px;
   /* margin: auto 20px 12px; */
   font-weight: var(--font-weight-2);
   color: var(--parag-text);
@@ -444,16 +445,17 @@ nav {
   margin-top: -40px;
   display: flex;
   flex-direction: column;
+  padding: 0 14px;
   gap: 6px;
 }
 
 .ana-text h3 {
-  font-size: 14px;
+  font-size: 24px;
   font-weight: var(--font-weight);
 }
 
 .ana-text p {
-  font-size: 11px;
+  font-size: 16px;
   font-weight: var(--font-weight-2);
   color: var(--parag-text);
 }
@@ -463,10 +465,10 @@ nav {
   align-items: center;
   gap: 4px;
   color: var(--accent);
-  font-size: 12px;
+  font-size: 14px;
 }
 
-a img {
+.ana-text a img {
   width: 16px;
   height: 12px;
 }
@@ -499,21 +501,21 @@ a img {
 }
 
 .contact h5 {
-  font-size: 10px;
+  font-size: 14px;
   color: var(--accent);
   font-weight: var(--font-weight-2);
   text-align: center;
 }
 
 .contact h2 {
-  font-size: 20px;
+  font-size: 24px;
   font-weight: var(--font-weight);
   text-align: center;
 }
 
 .contact > p {
   text-align: center;
-  font-size: 13px;
+  font-size: 16px;
   /* margin: auto 20px 12px; */
   font-weight: var(--font-weight-2);
   color: var(--parag-text);
@@ -542,7 +544,7 @@ textarea {
 input::placeholder,
 textarea::placeholder {
   color: var(--parag-text);
-  font-size: 10px;
+  font-size: 14px;
 }
 
 textarea {
@@ -550,6 +552,7 @@ textarea {
 }
 
 form button {
+  font-size: 14px;
   padding: 8px;
   border-radius: 16px;
   background-color: var(--accent);
@@ -596,7 +599,7 @@ footer {
   align-items: center;
   padding: 8px;
   text-align: center;
-  font-size: 12px;
+  font-size: 14px;
 }
 
 @keyframes marquee {
