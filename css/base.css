@@ -1,3 +1,5 @@
+@import "tailwindcss";
+
 * {
   margin: 0;
   padding: 0;
@@ -107,6 +109,7 @@ nav {
 
 .hero h1 {
   font-size: 30px;
+  font-weight: var(--font-weight1);
 }
 
 .hero p {
@@ -567,24 +570,25 @@ form button {
 }
 
 .marquee .link {
-  width: 50%;
+  width: 100%;
+  max-width: 60%;
   display: flex;
   justify-content: space-between;
   align-items: center;
   border-radius: 8px;
-  gap: 10px;
-  padding: 0 14px;
+  gap: 6px;
+  padding: 14px;
 }
 
 .marquee .link a {
   border: 1px solid var(--accent);
   border-radius: 30%;
-  padding: 0.3rem;
+  padding: 5px;
 }
 
 .marquee a img {
-  width: 20px;
-  height: 20px;
+  width: 25px;
+  height: 25px;
 }
 
 marquee {
