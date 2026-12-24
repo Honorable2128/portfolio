@@ -24,19 +24,35 @@
         <h3><span>H</span>onorable</h3>
       </div>
       <nav>
-        <a href="#">Home</a>
-        <a href="#">Services</a>
-        <a href="#">About</a>
-        <a href="#">Skills</a>
-        <a href="#">Portfolio</a>
-        <a href="#">Blog</a>
-        <a href="#">Contact</a>
+        <a href="#home">Home</a>
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Portfolio</a>
+        <!-- <a href="#blog">Blog</a> -->
+        <a href="#contact">Contact</a>
       </nav>
+      <div class="invisible"></div>
       <div class="menu-btn">
         <img src="/asset/icon/mdi--hamburger-open.svg" alt="menu" />
       </div>
     </header>
-    <section class="hero">
+    <aside class="">
+       <div class="header-name">
+        <div class="profile">
+          <img src="/asset/image/image_d3ecb82e.jpg" alt="profile-image" />
+        </div>
+        <h3><span>H</span>onorable</h3>
+      </div>
+      <a href="#home">Home</a>
+      <a href="#services">Services</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Portfolio</a>
+      <!-- <a href="#blog">Blog</a> -->
+      <a href="#contact">Contact</a>
+    </aside>
+    <section class="hero" id="home">
       <div class="hero-body">
         <h4>
           Hi there!
@@ -64,7 +80,7 @@
         <img src="/asset/image/image_9f554b81.jpg" alt="israel" />
       </div>
     </section>
-    <section class="service">
+    <section class="service" id="services">
       <h5>SERVICES</h5>
       <h2>My Services</h2>
       <p>
@@ -129,9 +145,33 @@
             </p>
           </div>
         </div>
+        <div class="service-list">
+          <div class="list-left">
+            <img src="/asset/icon/gemini-svg.svg" alt="excel-image" />
+          </div>
+          <div class="list-right">
+            <h3>Excel reports and cleanup</h3>
+            <p>
+              I clean messy spreadsheets and build Excel reports and trackers
+              that save you time.
+            </p>
+          </div>
+        </div>
+        <div class="service-list">
+          <div class="list-left">
+            <img src="/asset/icon/gemini-svg.svg" alt="excel-image" />
+          </div>
+          <div class="list-right">
+            <h3>Excel reports and cleanup</h3>
+            <p>
+              I clean messy spreadsheets and build Excel reports and trackers
+              that save you time.
+            </p>
+          </div>
+        </div>
       </div>
     </section>
-    <section class="about">
+    <section class="about" id="about">
       <h5>ABOUT ME</h5>
       <h2>About Me</h2>
       <p>I'm a developer who likes building things people actually use.</p>
@@ -139,63 +179,74 @@
         <div class="about-image">
           <img src="/asset/image/image_9f7a9369.jpg" alt="" />
         </div>
-        <h3>Glad you stopped by!</h3>
-        <p>
-          I'm a front-end developer and data analyst based in Lagos, Nigeria. I
-          build websites with HTML, CSS and React, and work with data in Power
-          BI and Excel.
-        </p>
-        <p>
-          I've trained under a senior developer and worked with other team
-          members on websitebprojects using Git & GitHub. I'm looking for an
-          opportunity to keep growing as a front-end developer and take on real
-          projects.
-        </p>
-        <div class="about-details">
-          <div class="detaily">
-            <h4>Name</h4>
-            <p>Jaiyesinmi Israel</p>
-          </div>
-          <div class="detaily">
-            <h4>Phone</h4>
-            <p>
-              <img
-                src="/asset/icon/emojione-v1--telephone-receiver.svg"
-                alt=""
-              /><a href="tel:+2347052961129">07052961129</a>
-            </p>
-          </div>
-          <div class="detaily">
-            <h4>Email</h4>
-            <p>
-              <img src="/asset/icon/arcticons--mail.svg" alt="email" /><a
-                href="mailto:izeflizzy2002@gmail.com"
-                >izeflizzy2002@gmail.com</a
-              >
-            </p>
-          </div>
-          <div class="detaily">
-            <h4>Location</h4>
-            <p>
-              <img
-                src="/asset/icon/akar-icons--location.svg"
-                alt="location-icon"
-              />Lagos, Nigeria.
-            </p>
-          </div>
-          <div class="detaily">
-            <h4>Git & GitHub</h4>
-            <p>
-              <img
-                src="/asset/icon/akar-icons--github-fill.svg"
-                alt="git-icon"
-              /><a href="https://github.com/Honorable2128">Honorable2128</a>
-            </p>
+        <div class="about-text-container">
+          <h3>Glad you stopped by!</h3>
+          <p>
+            I'm a front-end developer and data analyst based in Lagos, Nigeria.
+            I build websites with HTML, CSS and React, and work with data in
+            Power BI and Excel.
+          </p>
+          <p>
+            I've trained under a senior developer and worked with other team
+            members on websitebprojects using Git & GitHub. I'm looking for an
+            opportunity to keep growing as a front-end developer and take on
+            real projects.
+          </p>
+          <div class="about-details">
+            <div class="detaily">
+              <h4>Name</h4>
+              <p>Jaiyesinmi Israel</p>
+            </div>
+            <div class="detaily">
+              <h4>Phone</h4>
+              <p>
+                <img
+                  src="/asset/icon/emojione-v1--telephone-receiver.svg"
+                  alt=""
+                /><a href="tel:+2347052961129">07052961129</a>
+              </p>
+            </div>
+            <div class="detaily">
+              <h4>Email</h4>
+              <p>
+                <img src="/asset/icon/arcticons--mail.svg" alt="email" /><a
+                  href="mailto:izeflizzy2002@gmail.com"
+                  >izeflizzy2002@gmail.com</a
+                >
+              </p>
+            </div>
+            <div class="detaily">
+              <h4>Location</h4>
+              <p>
+                <img
+                  src="/asset/icon/akar-icons--location.svg"
+                  alt="location-icon"
+                />Lagos, Nigeria.
+              </p>
+            </div>
+            <div class="detaily">
+              <h4>Git & GitHub</h4>
+              <p>
+                <img
+                  src="/asset/icon/akar-icons--github-fill.svg"
+                  alt="git-icon"
+                /><a href="https://github.com/Honorable2128">Honorable2128</a>
+              </p>
+            </div>
+            <div class="detaily">
+              <h4>Git & GitHub</h4>
+              <p>
+                <img
+                  src="/asset/icon/akar-icons--github-fill.svg"
+                  alt="git-icon"
+                /><a href="https://github.com/Honorable2128">Honorable2128</a>
+              </p>
+            </div>
           </div>
         </div>
       </div>
     </section>
-    <section class="skills">
+    <section class="skills" id="skills">
       <h5>Skills</h5>
       <h2>My Skills</h2>
       <p>Tools I use to build websites and reports.</p>
@@ -252,7 +303,7 @@
         </div>
       </div>
     </section>
-    <section class="projects">
+    <section class="projects" id="projects">
       <h5>PROJECTS</h5>
       <h2>My Projects</h2>
       <p>A few things I've built.</p>
@@ -287,14 +338,32 @@
             /></a>
           </div>
         </div>
-        <button>See all projects</button>
+        <!-- Change of image -->
+        <div class="analytics">
+          <div class="ana-image">
+            <img src="/asset/image/dash2.png" alt="dashboard" />
+          </div>
+          <div class="ana-text">
+            <h3>Retail Sales Report</h3>
+            <p>Power BI report for sales and stock.</p>
+            <a href="" target="_blank"
+              >View project
+              <img
+                src="/asset/icon/akar-icons--arrow-right.svg"
+                alt="ArrowRight"
+            /></a>
+          </div>
+        </div>
       </div>
+      <button>See all projects</button>
       <div class="line"></div>
     </section>
-    <section class="contact">
-      <h5>CONTACT</h5>
-      <h2>Let's Talk</h2>
-      <p>Have a project in mind? Send me a message.</p>
+    <section class="contact" id="contact">
+      <div class="contacts">
+        <h5>CONTACT</h5>
+        <h2>Let's Talk</h2>
+        <p>Have a project in mind? Send me a message.</p>
+      </div>
       <form action="">
         <input type="text" placeholder="Your name" />
         <input type="email" name="" id="" placeholder="Your email" />
@@ -304,22 +373,22 @@
     </section>
     <section class="marquee">
       <div class="link">
-        <a href="#"
+        <a href="https://wa.me/2347052961129" target="_blank" rel="noopener noreferrer"
           ><img
-            src="/asset/icon/basil--facebook-solid.svg"
-            alt="facebook-profile-link"
+            src="/asset/icon/akar-icons--whatsapp-fill.svg"
+            alt="whatsapp-profile-link"
         /></a>
-        <a href="#"
+        <a href="https://x.com/Honorable2128_" target="_blank" rel="noopener noreferrer"
           ><img
             src="/asset/icon/iconaut--x-twitter-duotone.svg"
             alt="twitter-profile-link"
         /></a>
-        <a href="#"
+        <a href="tiktok.com/@honorable_bhaba_ibeji" target="_blank" rel="noopener noreferrer"
           ><img
             src="/asset/icon/akar-icons--tiktok-fill.svg"
             alt="tiktok-profile-link"
         /></a>
-        <a href="#"
+        <a href="https://www.linkedin.com/in/jaiyesinmi-israel-374a14436" target="_blank" rel="noopener noreferrer"
           ><img
             src="/asset/icon/basil--linkedin-outline.svg"
             alt="linkedIn-profile-link"
